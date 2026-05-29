@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #000000;
+  --text: #ffffff;
+  --muted: #9ca3af;
+  --border: #1f1f1f;
+  --accent: #c9a24e;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Arial;
+}
+
+/* Smooth luxury feel */
+a, button {
+  transition: all 0.25s ease;
+}
+
+/* remove ugly focus */
+button:focus {
+  outline: none;
+}
